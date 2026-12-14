@@ -7,7 +7,7 @@
 
 <h3> 👩🏻‍💻 &nbsp;About Me </h3>
 
-- 🛠️ I'm currently working as **Data Analyst** for [Forum SuperMayorista](https://www.linkedin.com/company/forum-supermayorista/) 
+- 🛠️ I'm currently working as **Software Development & Database Specialist** for [Forum SuperMayorista](https://www.linkedin.com/company/forum-supermayorista/) 
 - 🌱 Specializing as a **Data & AI Engineer**, mastering advanced workflows in **Generative AI**, **Multi-Agent Systems**, and scalable backend solutions.
 - 🎓 Transitioning my academic background toward the fusion of **Artificial Intelligence, Industrial Automation, and Robotics**.
 - 👩🏻‍💻 Focused on building production-ready, end-to-end solutions combining **LLMs/VLMs**, **RAG architectures**, **Entity Resolution pipelines**, and real-time distributed backends.
@@ -26,12 +26,16 @@
 - ![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python) ![JavaScript](https://img.shields.io/badge/JavaScript-05122A?style=flat&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-05122A?style=flat&logo=typescript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-05122A?style=flat&logo=lists&logoColor=white)
 
 #### 🌐 Backend & Full-Stack Development
-- ![Django](https://img.shields.io/badge/Django-05122A.svg?logo=django&logoColor=white) ![Django REST Framework](https://img.shields.io/badge/-Django_REST-05122A?logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-05122A?style=flat&logo=fastapi) ![Next.js](https://img.shields.io/badge/Next.js-05122A?style=flat&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-05122A?style=flat&logo=react&logoColor=white)
+- ![Django](https://img.shields.io/badge/Django-05122A.svg?logo=django&logoColor=white) ![Django REST Framework](https://img.shields.io/badge/-Django_REST-05122A?logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-05122A?style=flat&logo=fastapi) ![React](https://img.shields.io/badge/React-05122A?style=flat&logo=react&logoColor=white)
 - ![React Native](https://img.shields.io/badge/React_Native-05122A?style=flat&logo=react&logoColor=white) ![Expo Go](https://img.shields.io/badge/Expo_Go-05122A?style=flat&logo=expo&logoColor=white)
 
+<!-- ![Next.js](https://img.shields.io/badge/Next.js-05122A?style=flat&logo=nextdotjs&logoColor=white) -->
+
 #### 🛢 Cloud Infrastructure, Databases & BaaS
-- ![Supabase](https://img.shields.io/badge/Supabase-05122A?style=flat&logo=supabase&logoColor=white) ![Neon DB](https://img.shields.io/badge/Neon_DB-05122A?style=flat&logo=neon&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-05122A?style=flat&logo=postgresql) ![MongoDB](https://img.shields.io/badge/-MongoDB-05122A?style=flat&logo=mongodb) ![Redis](https://img.shields.io/badge/Redis-05122A?style=flat&logo=redis&logoColor=white)
+- ![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-05122A?style=flat&logo=mssqlserver-white&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-05122A?style=flat&logo=postgresql) ![MongoDB](https://img.shields.io/badge/-MongoDB-05122A?style=flat&logo=mongodb) ![Redis](https://img.shields.io/badge/Redis-05122A?style=flat&logo=redis&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-05122A?style=flat&logo=mysql&logoColor=fff) ![Supabase](https://img.shields.io/badge/Supabase-05122A?style=flat&logo=supabase&logoColor=white)
 - ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-05122A?style=flat&logo=digitalocean&logoColor=white) ![Google Cloud Platform](https://img.shields.io/badge/-Google%20Cloud%20Platform-05122A?style=flat&logo=google%20cloud&logoColor=white) ![Render](https://img.shields.io/badge/-Render-05122A?style=flat&logo=render)
+
+<!-- ![Neon DB](https://img.shields.io/badge/Neon_DB-05122A?style=flat&logo=neon&logoColor=white) -->
 
 #### ⚙️ DevOps, CI/CD & Automation
 - ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-05122A?style=flat&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=docker) ![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)
